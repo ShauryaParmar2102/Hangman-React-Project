@@ -15,6 +15,9 @@ This project was developed to practise React components, state management, TypeS
 - 🔄 Reset Game button
 - 🔍 Automatic word reveal when the player loses
 - 🧩 Reusable React components
+- 🌙 Dark-themed user interface
+- 🟢 Colour-coded keyboard buttons
+- ✨ Keyboard hover effects and animations
 
 ## 🛠️ Technologies Used
 
@@ -38,53 +41,48 @@ This project was developed to practise React components, state management, TypeS
 
 ## 📁 Project Structure
 
-| File                     | Description                                                                                |
-| ------------------------ | ------------------------------------------------------------------------------------------ |
-| `src/App.tsx`            | Main game component that manages game state, guesses, keyboard events and game conditions. |
-| `src/HangmanDrawing.tsx` | Displays the Hangman drawing based on the number of incorrect guesses.                     |
-| `src/HangmanWord.tsx`    | Displays hidden and correctly guessed letters and reveals the word when the player loses.  |
-| `src/Keyboard.tsx`       | Renders the interactive on-screen keyboard and handles letter selection.                   |
-| `src/wordList.json`      | Contains the words used for random word selection.                                         |
-| `src/main.tsx`           | Entry point that renders the React application.                                            |
-| `index.html`             | Main HTML document containing the React root element.                                      |
-| `package.json`           | Defines project dependencies and available npm scripts.                                    |
-| `package-lock.json`      | Records the installed dependency versions.                                                 |
-| `vite.config.ts`         | Contains the Vite configuration.                                                           |
-| `tsconfig.json`          | Contains TypeScript configuration settings.                                                |
-| `.gitignore`             | Prevents unnecessary files and folders from being uploaded to GitHub.                      |
-| `README.md`              | Contains project documentation and instructions.                                           |
+| File | Description |
+|------|-------------|
+| `src/App.tsx` | Manages game state, guesses, keyboard events and game conditions. |
+| `src/App.css` | Contains global styling, colours and game layout styles. |
+| `src/HangmanDrawing.tsx` | Displays the Hangman drawing based on incorrect guesses. |
+| `src/HangmanWord.tsx` | Displays hidden and correctly guessed letters. |
+| `src/Keyboard.tsx` | Renders the interactive keyboard and handles letter selection. |
+| `src/keyboard.module.css` | Contains keyboard colours, button styling and animations. |
+| `src/wordList.json` | Contains the words used for random word selection. |
+| `src/main.tsx` | Entry point that renders the React application. |
+| `src/assets/` | Stores application assets. |
+| `public/` | Contains publicly accessible static assets. |
+| `index.html` | Main HTML document containing the React root element. |
+| `package.json` | Defines project dependencies and npm scripts. |
+| `package-lock.json` | Records dependency versions for consistent installations. |
+| `vite.config.ts` | Contains the Vite configuration. |
+| `tsconfig.json` | Contains TypeScript configuration settings. |
+| `eslint.config.js` | Contains code quality and linting rules. |
+| `.gitignore` | Excludes unnecessary files and folders from version control. |
+| `README.md` | Contains project documentation and instructions. |
 
 ## 🚀 Getting Started
 
 ### 📋 Prerequisites
 
-Ensure the following software is installed:
+Ensure you have the following tools installed before running the game:
 
-- [Node.js](https://nodejs.org/)
-- npm (included with Node.js)
-- [Git](https://git-scm.com/)
-- [Visual Studio Code](https://code.visualstudio.com/)
-
-### 📥 Installation
-
-## 🚀 Getting Started
-
-### 📋 Prerequisites
-
-Ensure the following software is installed:
-
-- [Node.js](https://nodejs.org/)
-- npm (included with Node.js)
-- [Git](https://git-scm.com/)
-- [Visual Studio Code](https://code.visualstudio.com/)
+| Tool | Description |
+|------|-------------|
+| 🟢 Node.js | Required to run the development environment. |
+| 📦 npm | Installs and manages project dependencies. Included with Node.js. |
+| 🔶 Git | Used to clone the repository and manage version control. |
+| 💻 Visual Studio Code | Recommended code editor for running and modifying the project. |
 
 ### 📥 Installation
 
 1. Clone the repository using Git or download it as a ZIP file.
-2. Open the downloaded repository in Visual Studio Code.
-3. Locate the project subfolder containing `package.json`.
-4. Right-click that folder and select **Open in Integrated Terminal**.
-5. Install the required dependencies:
+2. Extract the ZIP file if necessary.
+3. Open the repository in Visual Studio Code.
+4. Locate the project subfolder containing `package.json`.
+5. Right-click that folder and select **Open in Integrated Terminal**.
+6. Install the required dependencies:
 
    ```bash
    npm install
@@ -92,7 +90,7 @@ Ensure the following software is installed:
 
 ### ▶️ Starting the Game
 
-1. Ensure your terminal is in the directory containing `package.json`.
+1. Ensure your terminal is inside the directory containing `package.json`.
 2. Start the Vite development server:
 
    ```bash
@@ -104,40 +102,20 @@ Ensure the following software is installed:
 
 ### ⚠️ Troubleshooting
 
-If you receive an `ENOENT` error when running `npm run dev`,
-your terminal may be in the wrong directory.
+If you receive an `ENOENT` error when running `npm run dev`, your terminal may be in the wrong directory.
 
 To resolve this issue:
 
 1. Locate the folder containing `package.json`.
 2. Right-click the folder in the VS Code Explorer.
 3. Select **Open in Integrated Terminal**.
-4. Run `npm run dev` again.
+4. Run the following command again:
 
-Make sure you are inside the actual React project folder,
-not the parent repository folder.
-
-### 🎮 Starting the Game
-
-1. Ensure your terminal is inside the folder containing `package.json`.
-2. Run the following command:
-
+   ```bash
    npm run dev
+   ```
 
-3. Open the localhost URL displayed in the terminal.
-4. Enjoy playing Hangman!
-
-### ⚠️ Troubleshooting
-
-If you encounter an `ENOENT` error when running
-`npm run dev`, your terminal may be in the wrong directory.
-
-To resolve this issue:
-
-1. Locate the folder containing `package.json`.
-2. Right-click the folder in Visual Studio Code.
-3. Select **Open in Integrated Terminal**.
-4. Run `npm run dev` again.
+Make sure you are inside the actual React project folder, not the parent repository folder.
 
 ## 🧠 Skills Practised
 
@@ -149,6 +127,8 @@ To resolve this issue:
 - Keyboard event handling
 - Conditional rendering
 - Game logic development
+- CSS styling and animations
+- Debugging and troubleshooting
 - Code documentation
 - Git version control
 
@@ -164,11 +144,11 @@ To resolve this issue:
 - [ ] 📊 Win and loss statistics
 - [ ] 💾 Save player statistics using localStorage
 - [ ] 🔊 Sound effects and background music
-- [ ] 🌙 Dark and light mode
+- [ ] 🌙 Dark and light mode switching
 - [ ] ⏱️ Countdown timer
-- [ ] ✨ Improved animations and transitions
+- [ ] ✨ Additional animations and transitions
 - [ ] 📱 Responsive mobile layout
-- [ ] 🎨 Improved user interface
+- [ ] 🎨 Further user interface improvements
 
 ## 👨‍💻 Author
 
