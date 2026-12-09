@@ -104,14 +104,6 @@ Ensure the following software is installed:
 - [ ] 📱 Responsive mobile layout
 - [ ] 🎨 Improved user interface
 
-
-
-## 📌 Project Status
-
-🟢 Core game completed.
-
-The project will continue to receive additional features, visual improvements and gameplay enhancements.
-
 ## 👨‍💻 Author
 
 **Made by Shaurya Parmar**
