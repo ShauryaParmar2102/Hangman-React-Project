@@ -16,16 +16,15 @@ This project was developed to practise React components, state management, TypeS
 - 🔍 Automatic word reveal when the player loses
 - 🧩 Reusable React components
 
-\## 🛠️ Technologies Used
+## 🛠️ Technologies Used
 
-\- ⚛️ [React]\([https://react.dev/](https://react.dev/))
-\- 🔷 [TypeScript]\([https://www.typescriptlang.org/](https://www.typescriptlang.org/))
-\- ⚡ [Vite]\([https://vite.dev/](https://vite.dev/))
-\- 🎨 [CSS]\([https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS))
-\- 🌐 [HTML5]\([https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML))
-\- 📄 [JSON]\([https://www.json.org/](https://www.json.org/))
-\- 🐙 [Git]\([https://git-scm.com/](https://git-scm.com/)) & [GitHub]\([https://github.com/](https://github.com/))
-------------------------------------------------------------------------------------------------------------------
+- ⚛️ [React](https://react.dev/)
+- 🔷 [TypeScript](https://www.typescriptlang.org/)
+- ⚡ [Vite](https://vite.dev/)
+- 🎨 [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- 🌐 [HTML5](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- 📄 [JSON](https://www.json.org/)
+- 🐙 [Git](https://git-scm.com/) & [GitHub](https://github.com/)
 
 ## 🕹️ How to Play
 
