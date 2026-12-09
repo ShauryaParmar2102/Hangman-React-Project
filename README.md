@@ -18,13 +18,21 @@ This project was developed to practise React components, state management, TypeS
 
 ## 🛠️ Technologies Used
 
-- ⚛️ [React](https://react.dev/)
-- 🔷 [TypeScript](https://www.typescriptlang.org/)
-- ⚡ [Vite](https://vite.dev/)
-- 🎨 [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
-- 🌐 [HTML5](https://developer.mozilla.org/en-US/docs/Web/HTML)
-- 📄 [JSON](https://www.json.org/)
-- 🐙 [Git](https://git-scm.com/) & [GitHub](https://github.com/)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+
+[![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
+
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 
 ## 🕹️ How to Play
 
