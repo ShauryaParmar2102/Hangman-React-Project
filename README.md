@@ -21,11 +21,17 @@ This project was developed to practise React components, state management, TypeS
 
 ## 📸 Screenshots
 
-<img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/9353bbe0-4f41-4de2-b2a3-b06b3c13bce8" />
+<img width="1917" height="865" alt="image" src="https://github.com/user-attachments/assets/1b85663c-47af-4bf5-99ab-2db1a9698ff1" />
 
-<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/4a346097-9da2-43d6-a040-c4eeecea69a7" />
+<img width="1901" height="873" alt="image" src="https://github.com/user-attachments/assets/bf99d2f0-f3b0-4f98-948c-cd82f6ed126d" />
 
-<img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/0d2a6eb4-0ba0-4c49-a199-515b397a3796" />
+<img width="1917" height="866" alt="image" src="https://github.com/user-attachments/assets/f4bc5b60-2b1f-40c0-ac0b-109713aa2dfe" />
+
+<img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/bdc25707-8210-4e56-839b-8eab61a25cb5" />
+
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/5dd74f0e-0f7f-4b8a-b98f-648bca25996a" />
+
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/e116ec7c-309b-4c54-976f-f0acf28ab35f" />
 
 
 
@@ -141,6 +147,7 @@ Make sure you are inside the actual React project folder, not the parent reposit
 - Debugging and troubleshooting
 - Code documentation
 - Git version control
+- 
 
 ## 🔮 Future Improvements
 
