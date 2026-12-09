@@ -1,0 +1,165 @@
+# 🎮 Hangman Game
+
+A classic Hangman game built using **React, TypeScript and Vite**. Players must guess a randomly selected word before making six incorrect guesses.
+
+This project was developed to practise React components, state management, TypeScript, event handling and game development.
+
+## ✨ Features
+
+- 🎲 Random word selection
+- ⌨️ Interactive on-screen keyboard
+- 🖥️ Physical keyboard support
+- 🎨 Dynamic Hangman drawing
+- 🔤 Correct and incorrect letter tracking
+- 🏆 Winning and losing conditions
+- 🔄 Reset Game button
+- 🔍 Automatic word reveal when the player loses
+- 🧩 Reusable React components
+- 🌙 Dark-themed user interface
+- 🟢 Colour-coded keyboard buttons
+- ✨ Keyboard hover effects and animations
+
+## 📸 Screenshots
+
+<img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/9353bbe0-4f41-4de2-b2a3-b06b3c13bce8" />
+
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/4a346097-9da2-43d6-a040-c4eeecea69a7" />
+
+<img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/0d2a6eb4-0ba0-4c49-a199-515b397a3796" />
+
+
+
+## 🛠️ Technologies Used
+
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)](https://www.json.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
+
+## 🕹️ How to Play
+
+1. Start the game.
+2. Guess a letter using the on-screen or physical keyboard.
+3. Correct guesses reveal letters in the hidden word.
+4. Incorrect guesses add body parts to the Hangman drawing.
+5. Guess the entire word before making six incorrect guesses.
+6. Click **Reset Game** to start another round.
+
+## 📁 Project Structure
+
+| File | Description |
+|------|-------------|
+| `src/App.tsx` | Manages game state, guesses, keyboard events and game conditions. |
+| `src/App.css` | Contains global styling, colours and game layout styles. |
+| `src/HangmanDrawing.tsx` | Displays the Hangman drawing based on incorrect guesses. |
+| `src/HangmanWord.tsx` | Displays hidden and correctly guessed letters. |
+| `src/Keyboard.tsx` | Renders the interactive keyboard and handles letter selection. |
+| `src/keyboard.module.css` | Contains keyboard colours, button styling and animations. |
+| `src/wordList.json` | Contains the words used for random word selection. |
+| `src/main.tsx` | Entry point that renders the React application. |
+| `src/assets/` | Stores application assets. |
+| `public/` | Contains publicly accessible static assets. |
+| `index.html` | Main HTML document containing the React root element. |
+| `package.json` | Defines project dependencies and npm scripts. |
+| `package-lock.json` | Records dependency versions for consistent installations. |
+| `vite.config.ts` | Contains the Vite configuration. |
+| `tsconfig.json` | Contains TypeScript configuration settings. |
+| `eslint.config.js` | Contains code quality and linting rules. |
+| `.gitignore` | Excludes unnecessary files and folders from version control. |
+| `README.md` | Contains project documentation and instructions. |
+
+## 🚀 Getting Started
+
+### 📋 Prerequisites
+
+Ensure you have the following tools installed before running the game:
+
+| Tool | Description |
+|------|-------------|
+| 🟢 Node.js | Required to run the development environment. |
+| 📦 npm | Installs and manages project dependencies. Included with Node.js. |
+| 🔶 Git | Used to clone the repository and manage version control. |
+| 💻 Visual Studio Code | Recommended code editor for running and modifying the project. |
+
+### 📥 Installation
+
+1. Clone the repository using Git or download it as a ZIP file.
+2. Extract the ZIP file if necessary.
+3. Open the repository in Visual Studio Code.
+4. Locate the project subfolder containing `package.json`.
+5. Right-click that folder and select **Open in Integrated Terminal**.
+6. Install the required dependencies:
+
+   ```bash
+   npm install
+   ```
+
+### ▶️ Starting the Game
+
+1. Ensure your terminal is inside the directory containing `package.json`.
+2. Start the Vite development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open the localhost URL displayed in the terminal.
+4. Enjoy playing Hangman!
+
+### ⚠️ Troubleshooting
+
+If you receive an `ENOENT` error when running `npm run dev`, your terminal may be in the wrong directory.
+
+To resolve this issue:
+
+1. Locate the folder containing `package.json`.
+2. Right-click the folder in the VS Code Explorer.
+3. Select **Open in Integrated Terminal**.
+4. Run the following command again:
+
+   ```bash
+   npm run dev
+   ```
+
+Make sure you are inside the actual React project folder, not the parent repository folder.
+
+## 🧠 Skills Practised
+
+- React component development
+- TypeScript props and types
+- React Hooks (`useState`, `useEffect` and `useCallback`)
+- State management
+- Array filtering and mapping
+- Keyboard event handling
+- Conditional rendering
+- Game logic development
+- CSS styling and animations
+- Debugging and troubleshooting
+- Code documentation
+- Git version control
+
+## 🔮 Future Improvements
+
+- [ ] 🏠 Main menu with Play, Instructions and Settings options
+- [ ] ⏸️ Pause menu
+- [ ] 🎚️ Easy, Medium and Hard difficulty levels
+- [ ] 💡 Hint system
+- [ ] 📚 Word categories
+- [ ] 🔢 Remaining guesses counter
+- [ ] 🏆 Score system
+- [ ] 📊 Win and loss statistics
+- [ ] 💾 Save player statistics using localStorage
+- [ ] 🔊 Sound effects and background music
+- [ ] 🌙 Dark and light mode switching
+- [ ] ⏱️ Countdown timer
+- [ ] ✨ Additional animations and transitions
+- [ ] 📱 Responsive mobile layout
+- [ ] 🎨 Further user interface improvements
+
+## 👨‍💻 Author
+
+**Made by Shaurya Parmar**
