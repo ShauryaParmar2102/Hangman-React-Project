@@ -7,17 +7,27 @@ This project was developed to practise React components, state management, TypeS
 ## ✨ Features
 
 - 🎲 Random word selection
+- 🏠 Main menu with Play, How to Play and Settings
+- 📖 Professionally designed instructions screen
+- ⚙️ Customisable game settings
+- 🎚️ Easy, Normal and Hard difficulty levels
+- 🌙 Light and Dark Mode switching
+- 🔢 Optional remaining guesses counter
+- 🔊 Correct and incorrect guess sound effects
+- 🎵 Winning, losing and reset sound effects
 - ⌨️ Interactive on-screen keyboard
 - 🖥️ Physical keyboard support
 - 🎨 Dynamic Hangman drawing
 - 🔤 Correct and incorrect letter tracking
 - 🏆 Winning and losing conditions
 - 🔄 Reset Game button
+- ↩️ Enter key restart support
 - 🔍 Automatic word reveal when the player loses
 - 🧩 Reusable React components
-- 🌙 Dark-themed user interface
 - 🟢 Colour-coded keyboard buttons
 - ✨ Keyboard hover effects and animations
+- 📱 Responsive gameplay layout
+- 🔧 Restore Default Settings functionality
 
 ## 📸 Screenshots
 
@@ -47,18 +57,38 @@ This project was developed to practise React components, state management, TypeS
 
 ## 🕹️ How to Play
 
-1. Start the game.
+1. Select **Play Game** from the main menu.
 2. Guess a letter using the on-screen or physical keyboard.
 3. Correct guesses reveal letters in the hidden word.
 4. Incorrect guesses add body parts to the Hangman drawing.
 5. Guess the entire word before making six incorrect guesses.
-6. Click **Reset Game** to start another round.
+6. Click **Reset Game** or press Enter when no button is focused to start another round.
+7. Return to the main menu to access instructions or customise your settings.
+
+## ⚙️ Game Settings
+
+| Setting | Available Options |
+|---------|-------------------|
+| Difficulty | Easy (3–5 letters), Normal (6–8 letters), Hard (9+ letters) |
+| Colour Theme | Light Mode, Dark Mode |
+| Remaining Guesses Counter | Enabled, Disabled |
+| Restore Default Settings | Restores the original game settings |
+
+## 🔊 Sound Effects
+
+The game uses the HTML Audio API to provide audio feedback during gameplay.
+
+- Correct letter guesses
+- Incorrect letter guesses
+- Winning the game
+- Losing the game
+- Restarting the game
 
 ## 📁 Project Structure
 
 | File | Description |
 |------|-------------|
-| `src/App.tsx` | Manages game state, guesses, keyboard events and game conditions. |
+| `src/App.tsx` | Manages game state, screen navigation, settings, keyboard events, sound effects and game conditions. |
 | `src/App.css` | Contains global styling, colours and game layout styles. |
 | `src/HangmanDrawing.tsx` | Displays the Hangman drawing based on incorrect guesses. |
 | `src/HangmanWord.tsx` | Displays hidden and correctly guessed letters. |
@@ -67,6 +97,13 @@ This project was developed to practise React components, state management, TypeS
 | `src/wordList.json` | Contains the words used for random word selection. |
 | `src/main.tsx` | Entry point that renders the React application. |
 | `src/assets/` | Stores application assets. |
+| `src/MainMenu.tsx` | Displays the main menu and handles screen navigation. |
+| `src/MainMenu.css` | Contains main menu styling and animations. |
+| `src/Settings.tsx` | Provides customisable difficulty, theme and gameplay settings. |
+| `src/Settings.css` | Contains settings screen styling. |
+| `src/Instructions.css` | Contains How to Play screen styling and responsive layouts. |
+| `src/SoundManager.ts` | Provides reusable sound effect playback functionality. |
+| `public/sounds/` | Contains WAV audio files used for game sound effects. |
 | `public/` | Contains publicly accessible static assets. |
 | `index.html` | Main HTML document containing the React root element. |
 | `package.json` | Defines project dependencies and npm scripts. |
@@ -138,33 +175,64 @@ Make sure you are inside the actual React project folder, not the parent reposit
 - TypeScript props and types
 - React Hooks (`useState`, `useEffect` and `useCallback`)
 - State management
+- Component communication through props
+- Callback functions
 - Array filtering and mapping
+- Random word generation
+- Difficulty-based word filtering
 - Keyboard event handling
+- Event listener registration and cleanup
 - Conditional rendering
+- Screen navigation
 - Game logic development
+- Winning and losing condition validation
+- Duplicate guess prevention
+- HTML Audio API
+- Sound effect integration
+- Reusable utility functions
+- CSS custom properties
+- Dynamic theme switching
+- CSS Flexbox and Grid
+- Responsive web design
 - CSS styling and animations
+- Media queries
+- User interface design
+- Separation of concerns
+- Modular code organisation
+- Browser Developer Tools
 - Debugging and troubleshooting
+- Functional testing
+- AI-assisted software development
 - Code documentation
-- Git version control
-- 
+- Technical documentation using Markdown
+- Git and GitHub version control
 
 ## 🔮 Future Improvements
 
-- [ ] 🏠 Main menu with Play, Instructions and Settings options
+### Completed Improvements
+
+- [x] 🏠 Main menu with Play, Instructions and Settings
+- [x] 🎚️ Easy, Normal and Hard difficulty levels
+- [x] 🔢 Optional remaining guesses counter
+- [x] 🔊 Gameplay sound effects
+- [x] 🌙 Dark and Light Mode switching
+- [x] ✨ Additional animations and transitions
+- [x] 📱 Responsive gameplay layout
+- [x] 🎨 Professional user interface improvements
+- [x] 📖 Redesigned How to Play screen
+- [x] ⚙️ Restore Default Settings functionality
+
+### Potential Future Improvements
+
 - [ ] ⏸️ Pause menu
-- [ ] 🎚️ Easy, Medium and Hard difficulty levels
 - [ ] 💡 Hint system
 - [ ] 📚 Word categories
-- [ ] 🔢 Remaining guesses counter
 - [ ] 🏆 Score system
 - [ ] 📊 Win and loss statistics
 - [ ] 💾 Save player statistics using localStorage
-- [ ] 🔊 Sound effects and background music
-- [ ] 🌙 Dark and light mode switching
+- [ ] 💾 Save game settings using localStorage
+- [ ] 🎵 Background music
 - [ ] ⏱️ Countdown timer
-- [ ] ✨ Additional animations and transitions
-- [ ] 📱 Responsive mobile layout
-- [ ] 🎨 Further user interface improvements
 
 ## 👨‍💻 Author
 
