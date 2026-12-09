@@ -1,28 +1,48 @@
-.btn{
+/* Default keyboard button styling. */
+.btn {
     width: 100%;
-    border: 3px solid black;
-    background: none;
+    border: 2px solid #475569;
+    background-color: #334155;
     aspect-ratio: 1 / 1;
     font-size: 2.5rem;
     text-transform: uppercase;
     padding: .5rem;
     font-weight: bold;
     cursor: pointer;
-    color: black
+    color: white;
+    border-radius: 10px;
+    transition: background-color 0.2s, transform 0.2s;
 }
 
+/* Correctly guessed letters. */
 .btn.active {
-    background-color: hsl(200, 100%, 50%);
+    background-color: #16a34a;
+    border-color: #22c55e;
     color: white;
 }
 
-.btn.inactive{
-    opacity: .3;
+/* Incorrectly guessed letters. */
+.btn.inactive {
+    background-color: #991b1b;
+    border-color: #ef4444;
+    color: white;
+    opacity: .6;
 }
 
+/* Hover and keyboard focus effects. */
 .btn:hover:not(:disabled),
-.btn:hover:not(:disabled),
-.btn:focus {
-    background-color: hsl(200, 100%, 75%);
+.btn:focus-visible:not(:disabled) {
+    background-color: #6366f1;
+    border-color: #818cf8;
+    transform: translateY(-3px);
 }
 
+/* Animation when pressing a button. */
+.btn:active:not(:disabled) {
+    transform: scale(0.95);
+}
+
+/* Prevents the pointer cursor on disabled buttons. */
+.btn:disabled {
+    cursor: not-allowed;
+}

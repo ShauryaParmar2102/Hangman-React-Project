@@ -3,6 +3,7 @@ import { HangmanDrawing } from "./HangmanDrawing"
 import { HangmanWord } from "./HangmanWord"
 import { Keyboard } from "./Keyboard"
 import words from "./wordList.json"
+import "./App.css"
 
 /**
  * Selects a random word from the JSON word list.
@@ -113,6 +114,14 @@ useEffect(() => {
     }
 })
 
+  /**
+   * Resets the game by selecting a new random word
+   * and clearing all previously guessed letters.
+   */
+  function resetGame() {
+      setWordToGuess(getWord())
+      setGuessedLetters([])
+  }
 
   // Renders the main game container using a centred flexbox layout.
   return <div style={{
@@ -126,8 +135,8 @@ useEffect(() => {
   >
     {/* Displays the result when the player wins or loses. */}
     <div style={{ fontSize: "2rem", textAlign: "center" }}>
-      { isWinner && "Winner! - Refresh to try again" }
-      { isLoser && "Nice Try - Refresh to try again" }
+      { isWinner && "Winner! - Click Reset Game to play again" }
+      { isLoser && "Nice Try - Click Reset Game to try again" }
       </div>
 
     {/* Draws body parts based on the number of incorrect guesses. */}
@@ -153,6 +162,20 @@ useEffect(() => {
       addGuessedLetter={addGuessedLetter}
 />
     </div>
+
+    {/* Resets the game when clicked. */}
+    <button onClick={resetGame} style={{
+        padding: "12px 24px",
+        fontSize: "1.2rem",
+        backgroundColor: "#2563eb",
+        color: "white",
+        border: "none",
+        borderRadius: "8px",
+        cursor: "pointer"
+    }}>
+        Reset Game
+    </button>
+
   </div>
 }
 

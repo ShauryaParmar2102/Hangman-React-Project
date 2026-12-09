@@ -1,0 +1,229 @@
+/* ==============================
+   Global Styling
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e1b4b);
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ==============================
+   Main Game Container
+================================= */
+
+.game-container {
+    max-width: 1000px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+/* ==============================
+   Game Header
+================================= */
+
+.game-header {
+    text-align: center;
+}
+
+.game-header h1 {
+    font-size: 3.5rem;
+    letter-spacing: 8px;
+    color: #a5b4fc;
+    margin: 0;
+    text-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+}
+
+.game-header p {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+/* ==============================
+   Game Status
+================================= */
+
+.game-status {
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-align: center;
+    color: #a5b4fc;
+}
+
+.game-status:empty {
+    display: none;
+}
+
+/* ==============================
+   Hangman Drawing Container
+================================= */
+
+.drawing-container {
+    width: 100%;
+    max-width: 500px;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ==============================
+   Remaining Guesses
+================================= */
+
+.attempts-container {
+    text-align: center;
+}
+
+.attempts-container p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.attempts-count {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #818cf8;
+}
+
+/* ==============================
+   Hidden Word Container
+================================= */
+
+.word-container {
+    width: 100%;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    overflow-x: auto;
+}
+
+/* ==============================
+   Keyboard Container
+================================= */
+
+.keyboard-container {
+    width: 100%;
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+/* ==============================
+   Game Controls
+================================= */
+
+.game-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+/* ==============================
+   Reset Game Button
+================================= */
+
+.reset-button {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 35px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.reset-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(99, 102, 241, 0.5);
+}
+
+.reset-button:active {
+    transform: scale(0.95);
+}
+
+.reset-button:focus-visible {
+    outline: 3px solid #c7d2fe;
+    outline-offset: 4px;
+}
+
+/* ==============================
+   Game Footer
+================================= */
+
+.game-footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+    padding: 15px;
+    margin-top: auto;
+}
+
+/* ==============================
+   Responsive Design
+================================= */
+
+@media (max-width: 600px) {
+    .game-container {
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .game-header h1 {
+        font-size: 2.2rem;
+        letter-spacing: 4px;
+    }
+
+    .game-header p {
+        font-size: 0.9rem;
+    }
+
+    .drawing-container {
+        padding: 15px;
+    }
+
+    .word-container {
+        padding: 15px;
+    }
+
+    .keyboard-container {
+        padding: 10px;
+    }
+
+    .reset-button {
+        width: 100%;
+    }
+
+    .game-status {
+        font-size: 1.1rem;
+    }
+}
