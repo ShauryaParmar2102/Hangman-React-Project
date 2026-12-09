@@ -1,0 +1,104 @@
+/* Main menu layout */
+.main-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Game title */
+.main-menu h1 {
+    font-size: clamp(3rem, 8vw, 5rem);
+    font-weight: bold;
+    letter-spacing: 0.5rem;
+    color: #a5b4fc;
+    margin: 0;
+    text-shadow: 0 0 25px rgba(99, 102, 241, 0.4);
+}
+
+/* Game subtitle */
+.main-menu p {
+    font-size: 1.2rem;
+    color: #94a3b8;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+/* Menu button container */
+.menu-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+    max-width: 350px;
+}
+
+/* Menu buttons */
+.menu-buttons button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #334155;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+/* Highlights the Play Game button */
+.menu-buttons button:first-child {
+    background-color: #6366f1;
+    border-color: #818cf8;
+}
+
+/* Button hover effect */
+.menu-buttons button:hover {
+    background-color: #4f46e5;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Button click effect */
+.menu-buttons button:active {
+    transform: scale(0.97);
+}
+
+/* Keyboard navigation accessibility */
+.menu-buttons button:focus-visible {
+    outline: 3px solid #a5b4fc;
+    outline-offset: 4px;
+}
+
+/* Developer credits */
+.main-menu footer {
+    margin-top: 3rem;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 600px) {
+    .main-menu {
+        padding: 1rem;
+    }
+
+    .main-menu h1 {
+        letter-spacing: 0.2rem;
+    }
+
+    .main-menu p {
+        font-size: 1rem;
+    }
+
+    .menu-buttons {
+        max-width: 300px;
+    }
+}

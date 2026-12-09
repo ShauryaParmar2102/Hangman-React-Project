@@ -1,3 +1,4 @@
+
 // Defines the props required by the HangmanWord component.
 type HangmanWordProps = {
     reveal?: boolean // Determines whether the entire word is revealed
@@ -9,7 +10,7 @@ type HangmanWordProps = {
  * Displays the word that the player needs to guess in the Hangman game.
  *
  * Splits the word into individual letters and displays an underline
- * beneath each letter. Correctly guessed letters are displayed in black.
+ * beneath each letter. Correctly guessed letters adapt to the selected theme.
  * Unguessed letters remain hidden until the reveal property is enabled.
  * When the word is revealed, unguessed letters are displayed in red.
  *
@@ -25,19 +26,34 @@ export function HangmanWord({
 }: HangmanWordProps) {
 
     // Creates a horizontal layout for displaying the letters.
+    // UPDATED: Creates a responsive layout for displaying letters.
     return <div style={{
         display: "flex",
         gap: ".25rem",
-        fontSize: "6rem",
+
+        // UPDATED: Adjusts the letter size based on screen width.
+        fontSize: "clamp(1.2rem, 4vw, 4rem)",
+
         fontWeight: "bold",
         textTransform: "uppercase",
-        fontFamily: "monospace"
+        fontFamily: "monospace",
+
+        // NEW: Allows longer words to wrap onto another line.
+        flexWrap: "wrap",
+
+        // NEW: Keeps the letters centred.
+        justifyContent: "center",
+
+        // NEW: Prevents horizontal overflow.
+        maxWidth: "100%"
     }}>
         {/* Splits the word into individual letters and renders each letter. */}
         {wordToGuess.split("").map((letter, index) => (
 
-            // Displays an underline beneath each letter.
-            <span style={{ borderBottom: ".1em solid black" }} key={index}>
+            // UPDATED: Underline colour adapts to the selected theme.
+            <span style={{
+                borderBottom: ".1em solid var(--underline-color)"
+            }} key={index}>
                 <span style={{
 
                     // Reveals correctly guessed letters or the entire word.
@@ -45,10 +61,11 @@ export function HangmanWord({
                         ? "visible"
                         : "hidden",
 
-                    // Displays unguessed letters in red when revealed.
-                    // All other letters are displayed in black.
-                    color: !guessedLetters.includes(letter) && reveal ? "red" 
-                        : "black"
+                    // UPDATED: Letter colours adapt to the selected theme.
+                    // Unguessed letters remain red when revealed.
+                    color: !guessedLetters.includes(letter) && reveal
+                        ? "var(--incorrect-word-color)"
+                        : "var(--word-color)"
                 }}>
                     {letter}
                 </span>

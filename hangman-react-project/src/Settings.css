@@ -1,0 +1,243 @@
+
+/* ==========================================
+   Settings screen layout
+   ========================================== */
+
+.settings-screen {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 650px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* ==========================================
+   Settings header
+   ========================================== */
+
+.settings-header {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.settings-header h1 {
+    font-size: 3rem;
+    color: #a5b4fc;
+    text-transform: uppercase;
+    letter-spacing: 0.3rem;
+    margin: 0;
+}
+
+.settings-header p {
+    color: #94a3b8;
+    font-size: 1rem;
+    margin-top: 0.75rem;
+}
+
+/* ==========================================
+   Settings cards
+   ========================================== */
+
+.settings-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.settings-card h2 {
+    font-size: 1.4rem;
+    color: #a5b4fc;
+    margin-top: 0;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #334155;
+}
+
+/* Individual setting container */
+.setting-item {
+    padding: 1rem 0;
+}
+
+/* Adds separation between settings */
+.setting-item + .setting-item {
+    border-top: 1px solid #334155;
+}
+
+/* Setting labels */
+.setting-item label {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #e2e8f0;
+}
+
+/* Setting descriptions */
+.setting-item p {
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin: 0.5rem 0 1rem;
+}
+
+/* ==========================================
+   Dropdown menus
+   ========================================== */
+
+.setting-item select {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    background-color: #334155;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+}
+
+.setting-item select:hover {
+    border-color: #818cf8;
+}
+
+.setting-item select:focus-visible {
+    outline: 2px solid #818cf8;
+    outline-offset: 3px;
+}
+
+/* ==========================================
+   Toggle switch
+   ========================================== */
+
+.setting-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+/* Removes the default checkbox appearance */
+.setting-toggle input[type="checkbox"] {
+    appearance: none;
+    position: relative;
+    width: 50px;
+    height: 28px;
+    flex-shrink: 0;
+    background-color: #475569;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Toggle switch circle */
+.setting-toggle input[type="checkbox"]::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 4px;
+    left: 4px;
+    background-color: white;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+/* Enabled toggle switch */
+.setting-toggle input[type="checkbox"]:checked {
+    background-color: #6366f1;
+}
+
+/* Moves the circle when enabled */
+.setting-toggle input[type="checkbox"]:checked::before {
+    transform: translateX(22px);
+}
+
+.setting-toggle input[type="checkbox"]:focus-visible {
+    outline: 2px solid #a5b4fc;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   Settings navigation buttons
+   ========================================== */
+
+.settings-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Shared button styling */
+.settings-buttons button {
+    width: 100%;
+    padding: 14px 24px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+/* Restore defaults button */
+.restore-button {
+    background-color: #475569;
+}
+
+.restore-button:hover {
+    background-color: #64748b;
+}
+
+/* Return to main menu button */
+.settings-back-button {
+    background-color: #2563eb;
+}
+
+.settings-back-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Button click animation */
+.settings-buttons button:active {
+    transform: scale(0.97);
+}
+
+.settings-buttons button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   Developer credits
+   ========================================== */
+
+.settings-footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #94a3b8;
+    margin-top: 1rem;
+}
+
+/* ==========================================
+   Responsive design
+   ========================================== */
+
+@media (max-width: 600px) {
+    .settings-screen {
+        padding: 1rem;
+    }
+
+    .settings-header h1 {
+        font-size: 2rem;
+    }
+
+    .settings-card {
+        padding: 1rem;
+    }
+
+    .setting-item label {
+        font-size: 1rem;
+    }
+}

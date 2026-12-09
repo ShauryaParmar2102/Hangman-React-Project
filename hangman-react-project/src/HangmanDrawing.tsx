@@ -1,5 +1,5 @@
-// Colour used for the Hangman drawing and gallows.
-const DRAWING_COLOR = "#e2e8f0"
+// Automatically adapts the drawing colour to the selected theme.
+const DRAWING_COLOR = "var(--drawing-color)"
 
 // Hangman's head.
 const HEAD = (
