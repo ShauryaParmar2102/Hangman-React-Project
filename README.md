@@ -19,6 +19,16 @@ This project was developed to practise React components, state management, TypeS
 - 🟢 Colour-coded keyboard buttons
 - ✨ Keyboard hover effects and animations
 
+## 📸 Screenshots
+
+<img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/9353bbe0-4f41-4de2-b2a3-b06b3c13bce8" />
+
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/4a346097-9da2-43d6-a040-c4eeecea69a7" />
+
+<img width="1917" height="871" alt="image" src="https://github.com/user-attachments/assets/0d2a6eb4-0ba0-4c49-a199-515b397a3796" />
+
+
+
 ## 🛠️ Technologies Used
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
