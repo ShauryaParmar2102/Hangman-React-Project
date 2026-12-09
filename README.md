@@ -56,22 +56,88 @@ This project was developed to practise React components, state management, TypeS
 
 ## 🚀 Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 Ensure the following software is installed:
 
-- Node.js
-- npm
-- Git
-- Visual Studio Code or another code editor
+- [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
+- [Git](https://git-scm.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
 
-### Installation
+### 📥 Installation
 
-1. Clone the repository using Git.
-2. Open the project folder in your code editor.
-3. Install the project dependencies using `npm install`.
-4. Start the development server using `npm run dev`.
-5. Open the localhost URL displayed in the terminal.
+## 🚀 Getting Started
+
+### 📋 Prerequisites
+
+Ensure the following software is installed:
+
+- [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
+- [Git](https://git-scm.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+
+### 📥 Installation
+
+1. Clone the repository using Git or download it as a ZIP file.
+2. Open the downloaded repository in Visual Studio Code.
+3. Locate the project subfolder containing `package.json`.
+4. Right-click that folder and select **Open in Integrated Terminal**.
+5. Install the required dependencies:
+
+   ```bash
+   npm install
+   ```
+
+### ▶️ Starting the Game
+
+1. Ensure your terminal is in the directory containing `package.json`.
+2. Start the Vite development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open the localhost URL displayed in the terminal.
+4. Enjoy playing Hangman!
+
+### ⚠️ Troubleshooting
+
+If you receive an `ENOENT` error when running `npm run dev`,
+your terminal may be in the wrong directory.
+
+To resolve this issue:
+
+1. Locate the folder containing `package.json`.
+2. Right-click the folder in the VS Code Explorer.
+3. Select **Open in Integrated Terminal**.
+4. Run `npm run dev` again.
+
+Make sure you are inside the actual React project folder,
+not the parent repository folder.
+
+### 🎮 Starting the Game
+
+1. Ensure your terminal is inside the folder containing `package.json`.
+2. Run the following command:
+
+   npm run dev
+
+3. Open the localhost URL displayed in the terminal.
+4. Enjoy playing Hangman!
+
+### ⚠️ Troubleshooting
+
+If you encounter an `ENOENT` error when running
+`npm run dev`, your terminal may be in the wrong directory.
+
+To resolve this issue:
+
+1. Locate the folder containing `package.json`.
+2. Right-click the folder in Visual Studio Code.
+3. Select **Open in Integrated Terminal**.
+4. Run `npm run dev` again.
 
 ## 🧠 Skills Practised
 
