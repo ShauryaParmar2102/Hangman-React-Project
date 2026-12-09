@@ -31,8 +31,7 @@ This project was developed to practise React components, state management, TypeS
 
 <img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/5dd74f0e-0f7f-4b8a-b98f-648bca25996a" />
 
-<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/e116ec7c-309b-4c54-976f-f0acf28ab35f" />
-
+<img width="1916" height="862" alt="image" src="https://github.com/user-attachments/assets/7a977927-00b5-4bfb-ab19-3e8233c8201c" />
 
 
 ## 🛠️ Technologies Used
